@@ -8,3 +8,12 @@ body{
      font-weight: 700;
      
 }
+
+::-webkit-scrollbar{
+     width: 5px;
+     height: 5px;
+}
+
+::-webkit-scrollbar-thumb{
+     background:#F44335 ;
+}
